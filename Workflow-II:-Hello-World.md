@@ -1,11 +1,11 @@
 # Single Component Dockerized Application
 1. Accumulate list of necessary dependencies
-1. Create a Dockerfile ( **Page: [Dockerfile Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Dockerfile-Reference)** )
-1. Edit the Dockerfile to setup the software environment ( **Page: [Dockerfile Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Dockerfile-Reference)** )
-1. Configure necessary storage components ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-     * **Ex.** Named Volume for Persistent Data ( **See: Data Volumes - [Docker Engine Use](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-Use)** )
-1. Build a Docker Image from the Dockerfile ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-1. Run a Docker Container for the created image ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
+1. Create a Dockerfile ( **Page: [Dockerfile Reference](https://github.com/Wisedeath/DockerWiki/wiki/Dockerfile-Reference)** )
+1. Edit the Dockerfile to setup the software environment ( **Page: [Dockerfile Reference](https://github.com/Wisedeath/DockerWiki/wiki/Dockerfile-Reference)** )
+1. Configure necessary storage components ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Docker-Engine-API-Reference)** )
+     * **Ex.** Named Volume for Persistent Data ( **See: Data Volumes - [Docker Engine Use](https://github.com/Wisedeath/DockerWiki/wiki/Docker-Engine-Use)** )
+1. Build a Docker Image from the Dockerfile ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Docker-Engine-API-Reference)** )
+1. Run a Docker Container for the created image ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Docker-Engine-API-Reference)** )
 
 # What is a Dockerfile?
 A **Docker Image** is defined by a **Dockerfile**, a text file without an extension containing specific syntax to instruct the Docker daemon on how to build the image. A Dockerfile is similar to a _Makefile_ because both describe a set of instructions required to construct an application. Each Docker Image must derive from a **platform image**, which is often just the bare-bones version of an operating system. Platform images can be found on the official repository for Docker images, the [Docker Hub](https://hub.docker.com/). After defining a platform image, the user can utilize an array of instructions in the Dockerfile to set up the software environment as they would like. Each command within the Dockerfile creates a new image layer on top of the platform image, so, **commands such as** `RUN` **should be grouped together when possible.** In addition, instructions which will never change should be placed at the top of the Dockerfile to take advantage of the reuse of image layers. The user **must include at least one CMD statement in the Dockerfile to designate the PID 1 process of the container.**  
