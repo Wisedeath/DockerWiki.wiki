@@ -12,12 +12,12 @@ The two types of software which will be covered by this wiki are single componen
 # Multi-Component Dockerized Application
 1. Split your application into components, pairing components if convenient
 1. Accumulate list of dependencies necessary for each component
-1. Create a Dockerfile for each component ( **Page: [Dockerfile Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Dockerfile-Reference)** )
-1. Edit each Dockerfile to setup the software environment ( **Page: [Dockerfile Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Dockerfile-Reference)** )
-1. Configure necessary storage components ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-     * **Ex.** Named Volume for Persistent Data ( **See: Data Volumes - [Docker Engine Use](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-Use)** )
-1. Build Docker Images for each component ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-1. Run a Docker Container for each component image ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-1. Network the containers as required ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
+1. Create a Dockerfile for each component ( **Page: [Dockerfile Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Dockerfile)** )
+1. Edit each Dockerfile to setup the software environment ( **Page: [Dockerfile Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Dockerfile)** )
+1. Configure necessary storage components ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
+     * **Ex.** Named Volume for Persistent Data ( **See: Data Volumes - [Docker Engine Use](https://github.com/Wisedeath/DockerWiki/wiki/Primer:-Docker-Engine)** )
+1. Build Docker Images for each component ( **Page: [Docker Engine API Reference](hhttps://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
+1. Run a Docker Container for each component image ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
+1. Network the containers as required ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
 
 # Lets dive right into an [example!](https://github.com/Wisedeath/DockerWiki/wiki/Workflow-II:-Hello-World)
