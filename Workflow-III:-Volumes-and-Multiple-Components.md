@@ -1,13 +1,13 @@
 # Multi-Component Dockerized Application
 1. Split your application into components, pairing components if convenient
 1. Accumulate list of dependencies necessary for each component
-1. Create a Dockerfile for each component ( **Page: [Dockerfile Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Dockerfile-Reference)** )
-1. Edit each Dockerfile to setup the software environment ( **Page: [Dockerfile Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Dockerfile-Reference)** )
-1. Configure necessary storage components ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-     * **Ex.** Named Volume for Persistent Data ( **See: Data Volumes - [Docker Engine Use](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-Use)** )
-1. Build Docker Images for each component ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-1. Run a Docker Container for each component image ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
-1. Network the containers as required ( **Page: [Docker Engine API Reference](https://github.ncsu.edu/nlwrenn/DockerWiki/wiki/Docker-Engine-API-Reference)** )
+1. Create a Dockerfile for each component ( **Page: [Dockerfile Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Dockerfile)** )
+1. Edit each Dockerfile to setup the software environment ( **Page: [Dockerfile Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Dockerfile)** )
+1. Configure necessary storage components ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
+     * **Ex.** Named Volume for Persistent Data ( **See: Data Volumes - [Docker Engine Use](https://github.com/Wisedeath/DockerWiki/wiki/Primer:-Docker-Engine)** )
+1. Build Docker Images for each component ( **Page: [Docker Engine API Reference](hhttps://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
+1. Run a Docker Container for each component image ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
+1. Network the containers as required ( **Page: [Docker Engine API Reference](https://github.com/Wisedeath/DockerWiki/wiki/Reference:-Docker-Engine-API)** )
 
 # What is a Data Volume?
 **Data Volumes** can be defined for a Docker image within the Dockerfile or as an option for the `docker run` command. The information kept by the data volume is stored in the directory _/var/lib/docker/volumes/_ regardless of the configuration mode of Devicemapper. There are two types of data volumes used by Docker, **named volumes** and **anonymous volumes**. A named volume is created by using the "docker volume" commands provided by the API. An anonymous volume is generated when the "VOLUME" Dockerfile keyword is used and when a path is provided as the source for a volume in a `docker run` command. A new anonymous volume is created each time a container is started, so, a user should use a named volume when working with stateful data.
