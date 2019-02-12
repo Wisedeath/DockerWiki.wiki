@@ -1,0 +1,2 @@
+## Build Verification Tests (Smoke Tests)
+When running (deploying) a Docker Image to a Docker Container, one should aim to execute a small set of deployment verification tests. These tests should be run after the Docker Container has been set up and started to ensure that the environment is configured properly. Simple shell scripts which verify the presence of start up logging information should suffice for non-user applications. For applications which have user interaction, one should verify that all key functionality is working as intended.
